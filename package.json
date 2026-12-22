@@ -1,0 +1,18 @@
+{
+  "name": "tokens-estimate",
+  "version": "1.0.0",
+  "description": "Fast token count estimate for LLM prompts without tokenizer files, plus truncate and chunk helpers. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["tokens","token-counter","llm","openai","claude","gemini","prompt","truncate","chunk","ai"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/tokens-estimate.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/tokens-estimate#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/tokens-estimate/issues" },
+  "engines": { "node": ">=18" }
+}
